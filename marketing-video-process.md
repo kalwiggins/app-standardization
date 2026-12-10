@@ -1,6 +1,6 @@
 # Marketing Video Process
 
-> **Scope.** The standard process for an app's first set of marketing videos: one short intro plus one video per headline feature, built as motion graphics timed to a recorded voiceover, then published to YouTube with titles, descriptions, thumbnails and cross-promotion. Reference implementation: **Evident** (five videos, November 2026).
+> **Scope.** The standard process for an app's first set of marketing videos: one short intro plus one video per headline feature, built as motion graphics timed to a recorded voiceover, then published to YouTube with titles, descriptions, thumbnails and cross-promotion. Reference implementations: **Evident** (eleven videos, November to December 2026) and **Throttle** (six videos, December 2026).
 
 Written 2026-11-22 from the Evident build. Every app in the portfolio should be able to follow this and end up with a matching set.
 
@@ -17,6 +17,23 @@ The one-line version: **the founder records the voice, the picture is a single H
 5. **One look across the series.** Same splash, same closing card, same fonts and palette, same music, same thumbnail system. A viewer who sees two videos should know they belong together.
 6. **Say what was not checked.** The build agent cannot hear audio. Every audio change is reported as "made, not listened to" and a person listens before it ships.
 
+### Each app keeps a video guide
+
+Principle 5 only holds if the look is written down. Every app with a channel keeps one file, `~/Movies/marketing-videos/<app>-series.md`, that anyone (or any agent) reads before making the next video, thumbnail or description. It has ten sections:
+
+1. Channel: URL, playlist, trailer, upload answers, what YouTube has not unlocked yet.
+2. Videos: every published video with folder, length, ID, title and end-screen target.
+3. What every video has in common: five to seven things a viewer would recognise.
+4. Look: colour tokens with their use, type sizes at 1920x1080, the accent rule, layouts with positions, mock-up parts, motion timings, splash and closing card.
+5. Sound: the voice setup and level, the one music track and how to extend it, mix targets.
+6. Words: who the script speaks to, each video shape with its recurring lines word for word, the claims that are easy to get wrong.
+7. Titles and descriptions: pattern, closing block, hashtags.
+8. Thumbnails: source, which version is live, tone rules.
+9. Adding a video: the steps for this series, which sibling folder to copy, the end-screen chain.
+10. Not checked.
+
+Start it from the skill's `templates/series.md` the day the app's look is chosen, fill each section as decisions are made, and write sections 3 to 8 from the first approved video's real files (values, not intentions). Update it after every publish. Worked examples: `evident-series.md` (Instrument Sans with a blue Vollkorn italic accent, grey canvas) and `throttle-series.md` (Inter Tight with a colour-only accent, cream canvas). They differ on purpose: each follows its own app's branding, and one app's style is never carried to another.
+
 ---
 
 ## 2. What to make
@@ -25,6 +42,7 @@ The one-line version: **the founder records the voice, the picture is a single H
 |---|---|---|
 | **Intro** | 35 to 40 s | The problem the app removes and the one-sentence answer. Ends on platforms supported and "bring your data with you". |
 | **One per headline feature** | 55 to 80 s | What the feature is for, how it works, who stays in control, how to migrate in. Ends by naming the other features. |
+| **One per integration** (optional, later) | 55 to 75 s | The merchant's problem with a tool they already use, "That's why [App] connects to X", how it works, what stays theirs. Ends "And X is just one connection." Only for integrations that work today. |
 
 Evident's set: Intro, Reviews, Rewards, Galleries, FAQs. Pick the features a buyer would search for by name.
 
@@ -362,13 +380,14 @@ Other routes considered: the YouTube Data API works and is free but needs a Goog
 
 ---
 
-## 13. Status of the reference implementation
+## 13. Status of the reference implementations
 
-| Item | Evident, 2026-11-22 |
-|---|---|
-| Five videos rendered and approved | Done |
-| Published or scheduled with title, description, thumbnail A | Done |
-| Playlist, end screens, cards, description links | Done |
-| Thumbnail A/B tests | Waiting on YouTube's advanced-features review; B thumbnails are built |
-| Channel trailer | Option not offered in Studio |
-| Watched on YouTube to confirm end screens and cards play | Not yet |
+| Item | Evident (as of 2026-12-10) | Throttle (as of 2026-12-10) |
+|---|---|---|
+| Videos rendered and approved | Intro and four features (Nov), six integration videos (Dec 2) | Intro and five features |
+| Published | First five public since Nov 22; integration videos scheduled one a day, Dec 2 to 7 | All six public Dec 2 |
+| Playlist, end screens, cards, description links | Done for the first five; integration-video pass planned for Dec 7, not confirmed | Done; cards skipped (videos under a minute) |
+| Video guide (`<app>-series.md`) | Written | Written |
+| Thumbnail in use | A (light) | B (dark) |
+| Thumbnail A/B tests | B thumbnails built; no test started | Locked until about Feb 2027 (channel history) |
+| Watched on YouTube to confirm end screens and cards play | Not yet | Not yet |
