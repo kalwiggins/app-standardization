@@ -429,4 +429,4 @@ Other routes considered: the YouTube Data API works and is free but needs a Goog
 | Thumbnail A/B tests | Waiting on YouTube's advanced-features review | Locked until the channel is about two months old |
 | Clickable site link in descriptions | | Locked for the same reason |
 | Watched on YouTube to confirm end screens play | Not yet | Not yet |
-| App video guide | Short notes, not yet in the section 3a shape | Written in full |
+| App video guide | Written in full (2026-12-10) | Written in full |
