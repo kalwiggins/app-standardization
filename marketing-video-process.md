@@ -347,6 +347,7 @@ Keep the bottom-right corner clear; YouTube puts the duration stamp there. Fit h
 - **Advanced features.** Thumbnail A/B testing ("Test & compare") needs this, and the review can take about a day.
 - **External link verification.** The site link in descriptions is not clickable until it is done.
 - **Second run: a brand-new channel waits about two months for both.** YouTube told Throttle's day-old channel it needed about two months of history. Launch without A/B tests, upload the preferred thumbnail, and note the date to try again.
+- **Third run: advanced features can be switched off after the fact.** Throttle's channel had them, then YouTube switched them off during its second batch, after an ID check was tried with an identity already used to verify another channel (the founder's reading). With the flag on, custom thumbnails are refused; titles, descriptions, playlists, scheduling and end screens still save. Studio offers an appeal for about two weeks, or a fresh application a month later. Upload each video's custom thumbnail as early as possible, and verify each channel with an identity not already used on another.
 - **Channel page.** Description, links, keywords and a banner (2560x1440, with everything that matters inside the centre 1546x423). Switch the Home tab on so the intro can be set as the channel trailer.
 - **Site and social links.** Add the channel to the app's site footer and its Organization schema, and make sure every profile uses the same company URLs.
 - **Upload defaults.** Set audience (not made for kids), category and language as channel defaults so every upload inherits them.
@@ -359,6 +360,8 @@ Keep the bottom-right corner clear; YouTube puts the duration stamp there. Fit h
 4. AI disclosure. The question covers realistic altered footage, real people, and music as the main focus. Motion graphics with a real voice and background music answers "No".
 5. Paid promotion: leave off unless the video carries someone else's promotion.
 6. Visibility: schedule. Evident published the intro first, then the four features 30 minutes apart.
+
+**Third run: a second batch goes out on a schedule.** Throttle's sixteen follow-up videos were scheduled in one sitting to go public one at a time, Monday, Wednesday and Friday at 10:00 AM Pacific, over six weeks, so the channel gets a steady stream instead of one burst. YouTube publishes each by itself. Keep the review copies only until the upload is done: the masters stay in each video's `renders/` folder (YouTube keeps only a compressed copy), and the duplicates handed over for upload can be deleted after checking they match.
 
 **Cross-promotion, after all videos exist:**
 
@@ -375,6 +378,8 @@ Not available: a clickable end-screen link to the site (needs the Partner Progra
 
 **Second run.** Cards were skipped on Throttle: its videos are under a minute and the end screen already carries the next link. When a video is added later, it goes on the end of the end-screen chain and takes over pointing at the intro, and every earlier description gets its link.
 
+**Third run: end screens on a scheduled batch.** A scheduled video is private, and end screens don't show while a video is private, so a chain of "next video" links would point at videos nobody can open yet. Throttle's batch used playlist + Subscribe + a "Best for viewer" video instead, built by hand on one video and copied to the other fifteen with the end-screen editor's **Import from video**, which puts the elements on each target's last five seconds by itself. Reopen each one afterwards to check it saved. Once the batch is public, each can be switched to point at the next video.
+
 **Driving Studio through a browser session.** No API or OAuth setup is needed, and it handles uploads of thumbnails. Things that went wrong and how to avoid them:
 
 - Hashtag autocomplete can silently replace the last hashtag typed with a longer suggestion. Read the saved description back and compare.
@@ -384,6 +389,8 @@ Not available: a clickable end-screen link to the site (needs the Partner Progra
 - The time field format changes with video length: `seconds:frames` under a minute, `minutes:seconds:frames` above.
 - Studio must be open in a browser signed in to the Google account that owns the channel; any other account gets "you don't have permission to view this page".
 - Typing a long description key by key can hang the tab when an extension is injecting panels. Insert the whole text in one step, then read it back.
+- The browser can drift to another channel on the same Google account, and Studio then answers "you don't have permission". Switch back from the avatar menu (Switch account), not by signing in again.
+- Keep each browser batch to two or three videos. Long runs time out, and a heavily loaded machine can drop the browser connection mid-run; check what was saved before carrying on.
 - Saving and publishing are public actions. Confirm final values with the founder before the first save, and confirm the schedule before scheduling.
 
 Other routes considered: the YouTube Data API works and is free but needs a Google Cloud project and OAuth consent screen, and videos uploaded through an unaudited project may be locked to private. A third-party tool's connector is the least effort if the channel is the one connected to it.
@@ -419,14 +426,14 @@ Other routes considered: the YouTube Data API works and is free but needs a Goog
 
 ## 13. Status of the reference implementations
 
-| Item | Evident, 2026-11-22 | Throttle, 2026-12-10 |
-|---|---|---|
-| Videos rendered and approved | Five | Six |
-| Published with title, description, thumbnail | Done, thumbnail A | Done, thumbnail B |
-| Playlist, end screens, description links | Done | Done |
-| Cards | Done | Skipped on purpose |
-| Channel trailer | Set | Set |
-| Thumbnail A/B tests | Waiting on YouTube's advanced-features review | Locked until the channel is about two months old |
-| Clickable site link in descriptions | | Locked for the same reason |
-| Watched on YouTube to confirm end screens play | Not yet | Not yet |
-| App video guide | Written in full (2026-12-10) | Written in full |
+| Item | Evident, 2026-11-22 | Throttle, 2026-12-10 | Throttle second batch, 2026-12-15 |
+|---|---|---|---|
+| Videos rendered and approved | Five | Six | Sixteen |
+| Published with title, description, thumbnail | Done, thumbnail A | Done, thumbnail B | Scheduled 2026-12-16 to 2027-01-25; thumbnail B on four, twelve wait on the advanced-features flag |
+| Playlist, end screens, description links | Done | Done | Done; end screens are playlist + Subscribe + Best for viewer |
+| Cards | Done | Skipped on purpose | Skipped on purpose |
+| Channel trailer | Set | Set | n/a |
+| Thumbnail A/B tests | Waiting on YouTube's advanced-features review | Locked until the channel is about two months old | Blocked: advanced features switched off |
+| Clickable site link in descriptions | | Locked for the same reason | Locked |
+| Watched on YouTube to confirm end screens play | Not yet | Not yet | Not yet (they show once each goes public) |
+| App video guide | Written in full (2026-12-10) | Written in full | Updated with the schedule |
